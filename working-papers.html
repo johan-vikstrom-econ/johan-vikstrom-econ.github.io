@@ -25,37 +25,45 @@
   <main>
     <h1 class="page-title">Working Papers &amp; Ongoing Research</h1>
 
+    <div class="filter-bar" role="group" aria-label="Filter working papers by field">
+      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter-btn" type="button" data-filter="labor" aria-pressed="false">Labor Economics</button>
+      <button class="filter-btn" type="button" data-filter="health" aria-pressed="false">Health Economics</button>
+      <button class="filter-btn" type="button" data-filter="econometrics" aria-pressed="false">Econometrics</button>
+    </div>
+    <p class="filter-count" id="filter-count">Showing all 13 items</p>
+
     <h2>Working Papers and Manuscripts</h2>
     <ul class="ref-list">
-      <li class="ref-item">
+      <li class="ref-item" data-topics="labor">
         <span class="ref-num">8.</span>
         <span class="ref-body">Cederlöf, J., Nilsen, G., and Vikström, J. (2026), &ldquo;Unemployment Insurance Duration and Labor Supply: A Registered Report&rdquo;, IFAU mimeo, draft available upon request.</span>
       </li>
-      <li class="ref-item">
+      <li class="ref-item" data-topics="labor">
         <span class="ref-num">7.</span>
         <span class="ref-body">Landais, C., Lundborg, P., Pazem, T., Plug, E., and Vikström, J. (2026), &ldquo;Gender Without Kids&rdquo;, IFAU mimeo, draft available upon request.</span>
       </li>
-      <li class="ref-item">
+      <li class="ref-item" data-topics="labor">
         <span class="ref-num">6.</span>
         <span class="ref-body">Rambjer, L., Uhlendorff, A., and Vikström, J. (2026), &ldquo;Strictness in the Evaluation of Job Search Effort and Employment Outcomes&rdquo;, IFAU mimeo. <span class="badge-row"><a class="pill" href="files/wp_Judge_Design_Monitoring_Sanctions-17.pdf" target="_blank" rel="noopener">PDF</a></span></span>
       </li>
-      <li class="ref-item">
+      <li class="ref-item" data-topics="labor">
         <span class="ref-num">5.</span>
         <span class="ref-body">Khaliliaraghi, S., Lundborg, P., and Vikström, J. (2026), &ldquo;Gender Gaps in Productivity, Wages, and Promotions: Evidence from a Random Task Allocation Policy&rdquo;, IFAU Working Paper 2026:7. <span class="badge-row"><a class="pill" href="files/wp_Gender_Productivity_Gap.pdf" target="_blank" rel="noopener">PDF</a></span></span>
       </li>
-      <li class="ref-item">
+      <li class="ref-item" data-topics="health">
         <span class="ref-num">4.</span>
         <span class="ref-body">van Empel, G., Avdic, D., Khalil, U., Kunz, J., Lagerqvist, B., and Vikström, J. (2025), &ldquo;Radiating influence? Spillover effects among physicians&rdquo;, Papers 2025-01, Centre for Health Economics, Monash University. <span class="badge-row"><a class="pill" href="files/wp_5_empel_et_al.pdf" target="_blank" rel="noopener">PDF</a></span></span>
       </li>
-      <li class="ref-item">
+      <li class="ref-item" data-topics="health">
         <span class="ref-num">3.</span>
         <span class="ref-body">Avdic, D., Lagerqvist, B., Gutacker, N., van Empel, G., and Vikström, J. (2024), &ldquo;Provider responses to market entry under competing health technologies&rdquo;, mimeo, Monash University. <span class="badge-row"><a class="pill" href="files/wp_4_avdic_et_al.pdf" target="_blank" rel="noopener">PDF</a></span></span>
       </li>
-      <li class="ref-item">
+      <li class="ref-item" data-topics="labor">
         <span class="ref-num">2.</span>
         <span class="ref-body">Cheung, M., Egebark, J., Forslund, A., Laun, L., Rödin, M., and Vikström, J. (2020), &ldquo;Implementation of a labor market program with more frequent meetings in Sweden&rdquo;, IFAU Working Paper 2020:22. <span class="badge-row"><a class="pill" href="files/wp_2_cheung_et_al.pdf" target="_blank" rel="noopener">PDF</a></span></span>
       </li>
-      <li class="ref-item">
+      <li class="ref-item" data-topics="labor">
         <span class="ref-num">1.</span>
         <span class="ref-body">Vikström, J. (2009), &ldquo;The effect of employer incentives in social insurance on individual wages&rdquo;, IFAU Working Paper 2009:13. <span class="badge-row"><a class="pill" href="files/wp_1_vikstrom.pdf" target="_blank" rel="noopener">PDF</a></span></span>
       </li>
@@ -63,11 +71,11 @@
 
     <h2>Work in Progress</h2>
     <ul class="simple-list">
-      <li><em>Private Providers in Labor Market Policy: How Reimbursement Schemes Shape Performance</em> (with Lisa Laun, Johan Egebark, Magnus Rödin)</li>
-      <li><em>How to Design Private Provider Schemes in Labor Market Policy</em> (with Simon Ek, Lisa Laun, Johan Egebark, Magnus Rödin)</li>
-      <li><em>Principles for Designing an Efficient Unemployment Insurance System</em> (with Gabriel Nilsen, Jonas Cederlöf)</li>
-      <li><em>Can Monitoring Improve the Performance of Private Providers?</em> (with Simon Ek, Johan Egebark, Magnus Rödin, Josefin Andersson)</li>
-      <li><em>When Monitoring Intensifies: Experimental Evidence on Job Search Quantity and Quality</em> (with Anders Böhlmark, Johan Egebark)</li>
+      <li data-topics="labor"><em>Private Providers in Labor Market Policy: How Reimbursement Schemes Shape Performance</em> (with Lisa Laun, Johan Egebark, Magnus Rödin)</li>
+      <li data-topics="labor"><em>How to Design Private Provider Schemes in Labor Market Policy</em> (with Simon Ek, Lisa Laun, Johan Egebark, Magnus Rödin)</li>
+      <li data-topics="labor"><em>Principles for Designing an Efficient Unemployment Insurance System</em> (with Gabriel Nilsen, Jonas Cederlöf)</li>
+      <li data-topics="labor"><em>Can Monitoring Improve the Performance of Private Providers?</em> (with Simon Ek, Johan Egebark, Magnus Rödin, Josefin Andersson)</li>
+      <li data-topics="labor"><em>When Monitoring Intensifies: Experimental Evidence on Job Search Quantity and Quality</em> (with Anders Böhlmark, Johan Egebark)</li>
     </ul>
   </main>
 
@@ -75,5 +83,6 @@
     <span>Johan Vikström &middot; IFAU &amp; Uppsala University</span>
     <span><a href="mailto:johan.vikstrom@ifau.uu.se">johan.vikstrom@ifau.uu.se</a> &middot; <a href="files/CV_Johan_Vikstrom.pdf" target="_blank" rel="noopener">CV (PDF)</a></span>
   </footer>
+  <script src="filter.js"></script>
 </body>
 </html>
